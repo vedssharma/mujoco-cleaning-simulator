@@ -2,6 +2,8 @@
 
 Autonomous Franka Emika Panda kitchen-cleanup simulation built with **MuJoCo 4** and **MuJoCo Studio WebViewer**.
 
+> **Live Demo:** View and interact with this simulation live in your browser at **[https://mujoco-kitchen-cleanup.fly.dev](https://mujoco-kitchen-cleanup.fly.dev)** (switch camera angles, inject messes, toggle RL vs. scripted wiping, and watch live telemetry — allow a few seconds to wake up if the server was idle).
+
 The robot autonomously sorts trash into an articulated hinged-lid bin (opening and closing the lid via physical contact), transfers dishes into the sink, organizes pantry items onto the shelf/counter, and picks up a kitchen sponge to sweep spilled crumbs.
 
 ## Key Capabilities
