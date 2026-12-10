@@ -1,0 +1,14 @@
+{
+  "approach_speed": 0.33,
+  "descend_speed": 0.22,
+  "transit_speed": 0.44,
+  "hover_clearance": 0.14,
+  "grasp_hold_s": 0.44,
+  "release_hold_s": 0.36,
+  "ik_damping": 0.05,
+  "pos_tol": 0.009,
+  "max_joint_speed": 2.35,
+  "wipe_mode": "rl",
+  "wipe_timeout_s": 16.0,
+  "retry_limit": 2
+}

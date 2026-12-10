@@ -1,0 +1,124 @@
+{
+  "wall_time_s": 193.19,
+  "baseline_params": {
+    "approach_speed": 0.28,
+    "descend_speed": 0.22,
+    "transit_speed": 0.38,
+    "hover_clearance": 0.14,
+    "grasp_hold_s": 0.44,
+    "release_hold_s": 0.36,
+    "ik_damping": 0.05,
+    "pos_tol": 0.009,
+    "max_joint_speed": 2.1,
+    "wipe_mode": "scripted",
+    "wipe_timeout_s": 12.0,
+    "retry_limit": 2
+  },
+  "champion_params": {
+    "approach_speed": 0.33,
+    "descend_speed": 0.22,
+    "transit_speed": 0.44,
+    "hover_clearance": 0.14,
+    "grasp_hold_s": 0.44,
+    "release_hold_s": 0.36,
+    "ik_damping": 0.05,
+    "pos_tol": 0.009,
+    "max_joint_speed": 2.35,
+    "wipe_mode": "rl",
+    "wipe_timeout_s": 16.0,
+    "retry_limit": 2
+  },
+  "final_val_comparison": {
+    "baseline_mean_score": 0.857417666666685,
+    "candidate_mean_score": 0.9467743333333424,
+    "mean_score_delta": 0.08935666666665748,
+    "baseline_success_rate": 0.125,
+    "candidate_success_rate": 0.75,
+    "wins": 7,
+    "losses": 1,
+    "ties": 0,
+    "p_value": 0.03515625,
+    "safety_veto": false,
+    "verdict": "BETTER"
+  },
+  "fork_check_t1_seed10": {
+    "base_score": 0.8098126666666804,
+    "fork_champ_score": 0.9984253333333347,
+    "base_crumbs": "4/6",
+    "fork_crumbs": "6/6"
+  },
+  "generations": [
+    {
+      "generation": 1,
+      "diagnostics": {
+        "slip_retries": 5,
+        "missed_crumbs": 9,
+        "missed_items": 2,
+        "timeouts": 0,
+        "high_force": 0,
+        "slow_episodes": 3
+      },
+      "promoted": true,
+      "promoted_mutation": "switch_to_rl_wiper",
+      "train_score": 0.9412793333333402,
+      "val_score": 0.9045118333333438,
+      "val_comparison": {
+        "baseline_mean_score": 0.857417666666685,
+        "candidate_mean_score": 0.9045118333333438,
+        "mean_score_delta": 0.0470941666666589,
+        "baseline_success_rate": 0.125,
+        "candidate_success_rate": 0.375,
+        "wins": 7,
+        "losses": 1,
+        "ties": 0,
+        "p_value": 0.03515625,
+        "safety_veto": false,
+        "verdict": "BETTER"
+      }
+    },
+    {
+      "generation": 2,
+      "diagnostics": {
+        "slip_retries": 5,
+        "missed_crumbs": 7,
+        "missed_items": 2,
+        "timeouts": 0,
+        "high_force": 0,
+        "slow_episodes": 2
+      },
+      "promoted": false,
+      "promoted_mutation": null,
+      "train_score": 0.9412793333333402,
+      "val_score": 0.9045118333333438,
+      "val_comparison": null
+    },
+    {
+      "generation": 3,
+      "diagnostics": {
+        "slip_retries": 5,
+        "missed_crumbs": 7,
+        "missed_items": 2,
+        "timeouts": 0,
+        "high_force": 0,
+        "slow_episodes": 2
+      },
+      "promoted": true,
+      "promoted_mutation": "balanced_fast_and_steady",
+      "train_score": 0.9634418333333387,
+      "val_score": 0.9467743333333424,
+      "val_comparison": {
+        "baseline_mean_score": 0.9045118333333438,
+        "candidate_mean_score": 0.9467743333333424,
+        "mean_score_delta": 0.04226249999999858,
+        "baseline_success_rate": 0.375,
+        "candidate_success_rate": 0.75,
+        "wins": 6,
+        "losses": 2,
+        "ties": 0,
+        "p_value": 0.14453125,
+        "safety_veto": false,
+        "verdict": "INDISTINGUISHABLE"
+      }
+    }
+  ]
+}

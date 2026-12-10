@@ -1,0 +1,15 @@
+# Reverse proxy config for MuJoCo Studio WebViewer (SharedArrayBuffer + WebSockets).
+# Replace :80 with your public domain (e.g. kitchen.example.com) for automatic HTTPS.
+
+{$DEMO_HOST::80} {
+	# Required by MuJoCo Studio WASM worker threads (SharedArrayBuffer).
+	header {
+		Cross-Origin-Opener-Policy "same-origin"
+		Cross-Origin-Embedder-Policy "require-corp"
+		Cross-Origin-Resource-Policy "cross-origin"
+	}
+
+	reverse_proxy {$UPSTREAM:127.0.0.1:8080} {
+		flush_interval -1
+	}
+}

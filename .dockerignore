@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+scene.xml
+checkpoints/rl_wiper_ppo.pt

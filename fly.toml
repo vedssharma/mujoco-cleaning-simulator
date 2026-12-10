@@ -1,0 +1,22 @@
+app = "mujoco-kitchen-cleanup"   # pick a globally unique app name
+primary_region = "ord"          # or iad, sjc, lax, lhr, etc.
+
+[build]
+  dockerfile = "deploy/Dockerfile"
+
+[env]
+  PUBLIC_DEMO = "1"
+  MUJOCO_GL = "osmesa"
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"   # sleeps when idle to save cost; use "off" for always-on
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 2
+  memory = "2gb"
